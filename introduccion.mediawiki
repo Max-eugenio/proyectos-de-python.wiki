@@ -1,0 +1,3 @@
+Welcome to the proyectos-de-python wiki!
+
+Este repositorio esta dedicado a todos mis proyectos en codigo para asi aprender mas sobre python.sientase libre de opinar y criticar constructivamente todo lo que hago para asi poder mejorar.
